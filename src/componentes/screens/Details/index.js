@@ -293,7 +293,7 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
   },
   description: {
-    fontSize: 16,
+    fontSize: 25,
     color: '#B8BCC8',
     lineHeight: 24,
     textAlign: 'justify',
